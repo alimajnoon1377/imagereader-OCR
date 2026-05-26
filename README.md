@@ -1,6 +1,6 @@
 <div align="center">
 
-# 📄 emagereader
+# 📄 Imagereader
 
 **Offline OCR for Persian, English & Mixed-Language Documents**
 
@@ -8,7 +8,7 @@
 [![License: MIT](https://img.shields.io/badge/License-MIT-green.svg)](LICENSE)
 [![OCR Engine](https://img.shields.io/badge/OCR-EasyOCR%20%7C%20Tesseract-orange)](https://github.com/JaidedAI/EasyOCR)
 [![Platform](https://img.shields.io/badge/Platform-Windows%20%7C%20Linux%20%7C%20macOS-lightgrey)](https://github.com)
-[![Stars](https://img.shields.io/github/stars/alimajnoon3/emagereader?style=social)](https://github.com/alimajnoon3/emagereader)
+[![Stars](https://img.shields.io/github/stars/alimajnoon3/Imagereader?style=social)](https://github.com/alimajnoon3/Imagereader)
 
 A fully **offline** Python tool that extracts text from PDF files and images using state-of-the-art OCR engines — with first-class support for **Persian (Farsi)**, **English**, and **mixed-language** documents. Available as both a clean **GUI application** and a powerful **CLI tool**.
 
@@ -56,8 +56,8 @@ A fully **offline** Python tool that extracts text from PDF files and images usi
 ### 1. Clone the repository
 
 ```bash
-git clone https://github.com/alimajnoon3/emagereader.git
-cd emagereader
+git clone https://github.com/alimajnoon3/Imagereader.git
+cd Imagereader
 ```
 
 ### 2. Install Python dependencies
@@ -172,7 +172,7 @@ python main.py book.pdf --engine easyocr --gpu
 ## 🗂️ Project Structure
 
 ```
-emagereader/
+Imagereader/
 ├── main.py          # Entry point — GUI launcher + CLI argument parser
 ├── ocr_engine.py    # OCR abstraction layer (EasyOCR & Tesseract)
 ├── pdf_handler.py   # PDF/image loading and image preprocessing
@@ -241,7 +241,7 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 <a name="فارسی"></a>
 
-## 📄 emagereader — راهنمای فارسی
+## 📄 Imagereader — راهنمای فارسی
 
 ابزاری کاملاً **آفلاین** برای استخراج متن از فایل‌های PDF و تصاویر، با پشتیبانی کامل از **فارسی**، **انگلیسی** و **متون ترکیبی**. دارای رابط گرافیکی (GUI) و خط فرمان (CLI).
 
@@ -263,8 +263,8 @@ This project is licensed under the **MIT License** — see the [LICENSE](LICENSE
 
 ```bash
 # کلون پروژه
-git clone https://github.com/alimajnoon3/emagereader.git
-cd emagereader
+git clone https://github.com/alimajnoon3/Imagereader.git
+cd Imagereader
 
 # نصب وابستگی‌ها
 pip install -r requirements.txt
@@ -336,7 +336,7 @@ brew install tesseract tesseract-lang
 ### 🗂️ ساختار پروژه
 
 ```
-emagereader/
+Imagereader/
 ├── main.py          # نقطه ورود — GUI + CLI
 ├── ocr_engine.py    # لایه انتزاع OCR (EasyOCR و Tesseract)
 ├── pdf_handler.py   # بارگذاری PDF/تصویر و پیش‌پردازش
@@ -365,6 +365,6 @@ emagereader/
 
 Made with ❤️ for the Persian developer community
 
-**[⬆ Back to top](#-emagereader)**
+**[⬆ Back to top](#-Imagereader)**
 
 </div>
