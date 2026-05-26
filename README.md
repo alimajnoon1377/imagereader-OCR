@@ -32,18 +32,6 @@ A fully **offline** Python tool that extracts text from PDF files and images usi
 - 💾 **Export to .txt** — save output with UTF-8 encoding, copy to clipboard
 - 🖱️ **Drag & Drop** — drop files directly onto the GUI window (optional)
 - 🚀 **GPU acceleration** — optional CUDA support for EasyOCR
-
----
-
-## 🖥️ Screenshots
-
-> GUI running on Windows with a mixed Persian/English invoice:
-
-<!-- Add screenshot here -->
-```
-[ Screenshot placeholder — add your own after first run ]
-```
-
 ---
 
 ## 🚀 Quick Start
