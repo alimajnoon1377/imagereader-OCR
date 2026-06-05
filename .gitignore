@@ -157,6 +157,15 @@ ENV/
 env.bak/
 venv.bak/
 
+# Project-specific virtual environments
+pdfreader/
+
+# EasyOCR downloaded models
+.EasyOCR/
+
+# Output text files
+*_ocr.txt
+
 # Spyder project settings
 .spyderproject
 .spyproject
